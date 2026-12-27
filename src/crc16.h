@@ -6,8 +6,6 @@
 #ifndef PAPEPOTV_CRC16_H
 #define PAPEPOTV_CRC16_H
 
-#include <stddef.h>
-
 #if 1
 #define CRC16_POLY 0xA001u /* x^0 + x^2 + x^15 + x^16 */
 #else

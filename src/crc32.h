@@ -6,8 +6,6 @@
 #ifndef PAPEPOTV_CRC32_H
 #define PAPEPOTV_CRC32_H
 
-#include <stddef.h>
-
 #if 0
 #define CRC32_POLY 0xD8018001uL /* x^0 + x^1 + x^3 + x^4 + x^15 + x^16 + x^31 + x^32 */
 #else

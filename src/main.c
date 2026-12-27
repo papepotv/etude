@@ -11,6 +11,7 @@
  */
 
 #include <assert.h>
+#include <stddef.h>
 #include <stdio.h>
 #include "crc16.h"
 #include "crc32.h"

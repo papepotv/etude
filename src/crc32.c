@@ -10,6 +10,7 @@
  * - isbn-13:978-0-321-84268-8
  */
 
+#include <stddef.h>
 #include "crc32.h"
 
 #if (CRC32_POLY & 0x7FuL) == 0x01uL

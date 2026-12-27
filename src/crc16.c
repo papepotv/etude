@@ -10,6 +10,7 @@
  * - isbn-13:978-0-321-84268-8
  */
 
+#include <stddef.h>
 #include "crc16.h"
 
 #if (CRC16_POLY & 0x7Fu) == 0x01u
